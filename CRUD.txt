@@ -1,0 +1,10 @@
+use schoolDB
+
+// insering data
+db.students.insertMany([
+    {student_id: "s001", name: "John Doe", age: 20, major: "Computer Science"},
+    {student_id: "s002", name: "Jane Smith", age: 22, major: "Mathematics"},
+    {student_id: "s003", name: "Alice Johnson", age: 21, major: "Physics"},
+    {student_id: "s004", name: "Bob Brown", age: 23, major: "Chemistry"},
+    {student_id: "s005", name: "Charlie Davis", age: 19, major: "Biology"}
+])
